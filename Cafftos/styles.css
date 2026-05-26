@@ -1,0 +1,35 @@
+        body {
+            background-color: #f7a655;
+        }
+
+        .milogo {
+            width: 70px;
+            border-radius: 50%;
+        }
+
+        .card img {
+            height: 250px;
+            object-fit: contain;
+            background-color: rgba(161, 46, 10, 0.801);
+        }
+
+        #carouselCatppuccino img {
+            height: 250px;
+            object-fit: contain;
+            background-color: rgba(161, 46, 10, 0.801);
+        }
+
+        .carousel-item img {
+            height: 700px;
+            width: 100%;
+            object-fit: contain;
+            background-color: rgba(161, 46, 10, 0.801);
+        }
+
+        @media (max-width: 1400px) {
+
+            .sidebar {
+                display: none;
+            }
+
+        }
